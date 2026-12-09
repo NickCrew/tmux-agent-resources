@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# No installation step; the TPM checkout is also the standalone command.
+set -euo pipefail
+current_dir=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
+exec "${AGENT_RESOURCES_PYTHON:-python3}" "$current_dir/resources.py" "$@"
